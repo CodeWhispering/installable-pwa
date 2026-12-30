@@ -2,7 +2,7 @@
 
 # Caderno de campo — PWA que funciona sem internet
 
-[![Testes](https://github.com/NullVulp/installable-pwa/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/installable-pwa/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/installable-pwa/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/installable-pwa/actions/workflows/testes.yml)
 
 Um app instalável para anotar vistorias em lugares sem sinal: garagem, casa de máquinas, obra. Tudo é gravado no aparelho na hora. Quando a internet volta, as mudanças vão para o servidor e chegam aos outros aparelhos do mesmo caderno. Se duas pessoas mudaram o mesmo campo, o app pergunta qual fica.
 
